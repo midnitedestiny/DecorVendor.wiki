@@ -1,1 +1,1 @@
-[<img width="2048" height="2048" alt="Image" src="https://github.com/user-attachments/assets/b128d69d-a72d-40b1-b2e3-bcf4698016c8" />](https://github.com/midnitedestiny/DecorVendor/issues/14#issue-5482722986)
+[<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/b128d69d-a72d-40b1-b2e3-bcf4698016c8" />](https://github.com/midnitedestiny/DecorVendor/issues/14#issue-5482722986)
